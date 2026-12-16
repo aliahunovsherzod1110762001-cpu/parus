@@ -1,0 +1,1 @@
+package com.google.android.exoplayer2.source.ads; public final class AdsMediaSource { private AdsMediaSource(){} public interface MediaSourceFactory { com.google.android.exoplayer2.source.MediaSource createMediaSource(android.net.Uri uri); int[] getSupportedTypes(); } }
