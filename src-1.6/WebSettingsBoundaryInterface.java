@@ -1,0 +1,1 @@
+package org.chromium.support_lib_boundary; import java.util.*; public interface WebSettingsBoundaryInterface { void setUserAgentMetadataFromMap(Map<String, Object> m); Map<String, Object> getUserAgentMetadataMap(); void setRequestedWithHeaderOriginAllowList(Set<String> s); }
